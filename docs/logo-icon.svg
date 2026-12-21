@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="StoryForge">
+<defs>
+  <linearGradient id="badge" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#16213A"/>
+    <stop offset="1" stop-color="#070B14"/>
+  </linearGradient>
+  <linearGradient id="ember" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFD166"/>
+    <stop offset="1" stop-color="#F5A524"/>
+  </linearGradient>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+  <rect x="8" y="8" width="496" height="496" rx="112" fill="url(#badge)" stroke="#24324F" stroke-width="4"/>
+  <rect x="24" y="24" width="464" height="464" rx="96" fill="none" stroke="#2E3E60" stroke-width="2" opacity="0.75"/>
+  <polygon points="92,394 250,430 250,442 92,406" fill="#7C8DB0" opacity="0.55"/>
+  <polygon points="420,394 262,430 262,442 420,406" fill="#7C8DB0" opacity="0.45"/>
+  <polygon points="92,306 250,342 250,430 92,394" fill="#EAF0FF"/>
+  <polygon points="420,306 262,342 262,430 420,394" fill="#C9D6F2"/>
+  <rect x="250" y="342" width="12" height="88" rx="6" fill="#8FA3C8"/>
+  <polygon points="256,104 283,179 358,206 283,233 256,308 229,233 154,206 229,179" fill="url(#ember)"/>
+  <polygon points="256,168 288,206 256,244 224,206" fill="#FFE3A3"/>
+  <polygon points="150,126 162,140 150,154 138,140" fill="#FFD166" opacity="0.9"/>
+  <polygon points="366,120 376,132 366,144 356,132" fill="#FFD166" opacity="0.65"/>
+</g>
+</svg>

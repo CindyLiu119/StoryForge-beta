@@ -1,0 +1,1 @@
+//对于function的MCP封装

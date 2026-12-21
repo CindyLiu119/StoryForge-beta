@@ -1,0 +1,32 @@
+[package]
+name = "StoryForge"
+version = "0.1.0"
+edition = "2024"
+license = "AGPL-3.0-or-later"
+
+[dependencies]
+# Web 框架，用于构建 HTTP 服务和路由
+axum = "0.8"
+
+# 异步运行时，features = ["full"] 启用所有功能（网络、定时器、文件 IO 等）
+tokio = { version = "1", features = ["full"] }
+
+# 序列化/反序列化框架，derive 特性用于自动生成 Serialize/Deserialize 实现
+serde = { version = "1", features = ["derive", "rc"] }
+
+# YAML和Json 格式的序列化/反序列化库，常与 serde 配合使用
+serde_yaml = "0.9"
+serde_json = "1"
+
+# 错误处理库，提供 anyhow::Result 和 anyhow! 宏，简化错误传播
+anyhow = "1"
+
+# 结构化日志:tracing 生态,配合按天滚动的文件输出
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+tracing-appender = "0.2"
+
+# 命令行解析(主流 CLI 库)
+clap = { version = "4", features = ["derive"] }
+ulid = { version = "3.0.0", features = ["serde"] }
+async-openai = { version = "0.43.0", features = ["chat-completion", "byot"] }

@@ -1,0 +1,9 @@
+server:
+  host: 127.0.0.1
+  port: 3000
+
+log:
+  min_level: info
+  dir: log
+  notify_on_error: false
+  retention_days: 7
